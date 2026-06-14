@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "apps", "apps", "{85A37C05-534A-4709-B4A6-D662EFBB3A99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOMCraft.Api", "apps\api\BOMCraft.Api.csproj", "{BA61625E-C8F5-4BDF-AB4B-C3F452B7D379}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOMCraft.Api.Tests", "apps\api.tests\BOMCraft.Api.Tests.csproj", "{2A0F7055-849C-4C50-8B33-69D185649085}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA61625E-C8F5-4BDF-AB4B-C3F452B7D379}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA61625E-C8F5-4BDF-AB4B-C3F452B7D379}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA61625E-C8F5-4BDF-AB4B-C3F452B7D379}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA61625E-C8F5-4BDF-AB4B-C3F452B7D379}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A0F7055-849C-4C50-8B33-69D185649085}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A0F7055-849C-4C50-8B33-69D185649085}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A0F7055-849C-4C50-8B33-69D185649085}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A0F7055-849C-4C50-8B33-69D185649085}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BA61625E-C8F5-4BDF-AB4B-C3F452B7D379} = {85A37C05-534A-4709-B4A6-D662EFBB3A99}
+		{2A0F7055-849C-4C50-8B33-69D185649085} = {85A37C05-534A-4709-B4A6-D662EFBB3A99}
+	EndGlobalSection
+EndGlobal
